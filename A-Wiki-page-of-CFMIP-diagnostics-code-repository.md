@@ -10,7 +10,7 @@
          * %git clone 'your repository URL (https)' : 
             * (The http address of your repository URL can be found by navigating to the repository home page or GitHub, selecting the 'Clone or download' option, then clicking a 'use http'. That will display URL to use for git clone commands. For example, the address of this repository is https://github.com/tsussi/cfmip-diagnostics-code-repository.git) 
       * Create directories and files under the cloned directory
-         * Please place your codes under code/'your programming language', (e.g. ~/github/crem/code/python/cloud_regime_error_metric_calc.py)
+         * Please place your codes under 'code/"your programming language"', (e.g. ~/github/crem/code/python/cloud_regime_error_metric_calc.py)
          * You can place image files within the repository so that these files can be inserted into a Wiki page (e.g. ~/github/crem/images/cremr.png )
       * %git add 'directory name' (and/or 'file name') : Make git track new directories and files. (Giving a directory name will make git track all files/directories underneath it. You can also use wildcard to add multiple files/directories.)
       * %git commit -m 'Descriptions of the change' : Commit changes to your local copy of the repository.
