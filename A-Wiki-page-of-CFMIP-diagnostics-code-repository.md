@@ -20,6 +20,10 @@
             * Your repository URL (ssh) can be found by navigating to the repository home page on GitHub, selecting the 'clone or download' option, then clicking the 'use SSH'. That will display the URL to use for git push commands.
             * %git remote set-url --push origin 'your repository URL (ssh)', then
             * %git push
-   3. Create a wiki page: You can create a Wiki page by clicking 'Wiki' button in the middle of the buttons at the top (See an example: https://github.com/tsussi/cloud-regime-error-metric/wiki) 
+   3. Create a wiki page: You can create a Wiki page by clicking 'Wiki' button in the middle of the buttons at the top (See an example: https://github.com/tsussi/cloud-regime-error-metric/wiki)
+
+### How to draw a table in GitHub
+Following is an example:
+![](https://github.com/tsussi/cfmip-diagnostics-code-repository/images/How_to_draw_a_table.png)
 
 [CFMIP diagnostics code catalogue (Tsushima et al.,to be submitted)](https://github.com/tsussi/cfmip-diagnostics-code-repository)
