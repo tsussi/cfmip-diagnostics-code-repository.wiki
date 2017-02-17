@@ -1,5 +1,5 @@
 # Instructions to your diagnostics code repository in [CFMIP diagnostics code catalogue (Tsushima et al.,to be submitted)](https://github.com/tsussi/cfmip-diagnostics-code-repository).
-## How to build a repository in GitHub
+## Build a repository in GitHub
    1. Sign up for GitHub (Create an account) [[https://github.com/]]
    2. Create a repository
       * Click 'New repository' button at the right side of the page of the main page (You can get there by clicking the octoCat icon at the top-left of the GitHub page)
@@ -21,14 +21,9 @@
             * Your repository URL (ssh) can be found by navigating to the repository home page on GitHub, selecting the 'clone or download' option, then clicking the 'use SSH'. That will display the URL to use for git push commands.
             * %git remote set-url --push origin 'your repository URL (ssh)', then
             * %git push
-   3. Create a wiki page: You can create a Wiki page by clicking 'Wiki' button in the middle of the buttons at the top (See an example: https://github.com/tsussi/cloud-regime-error-metric/wiki)
 
-### How to draw a table in GitHub
-
-Please make sure that your repository provide info of input and output of your code in README in your repository: 
-An example is at: https://github.com/tsussi/cloud-regime-error-metric/blob/master/README.md
-To draw a table, you can look at the page as an example. Please view it in ‘Raw’ mode, or see the image attached to this page.
-
+## Add info to a repository
+* Please make sure that your repository provide info of input and output of your code in README in your repository. An example is at: https://github.com/tsussi/cloud-regime-error-metric/blob/master/README.md
    1. 	Info about Input
       *	model variables
          *	Variable names (use CF standard names and variable names in CMIP, if available), CMOR labels (if available), data frequency, Unit 
@@ -42,5 +37,11 @@ To draw a table, you can look at the page as an example. Please view it in ‘Ra
    2. 	Info about Output
       *	Is the output data or a figure? 
       *	What is the format?
+
+* Creating a wiki page. Describing your diagnostic will help users to understand benefits of using your diagnostic: You can create a Wiki page by clicking 'Wiki' button in the middle of the buttons at the top (See an example: https://github.com/tsussi/cloud-regime-error-metric/wiki)
+
+#### How to draw a table in GitHub
+
+To draw a table, you can look at the page as an example. Please view it in ‘Raw’ mode, or see the image attached to this page.
 
 
