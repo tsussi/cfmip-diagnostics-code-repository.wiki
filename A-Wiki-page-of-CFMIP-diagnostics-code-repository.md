@@ -1,3 +1,4 @@
+# Instructions to your diagnostics code repository in [CFMIP diagnostics code catalogue (Tsushima et al.,to be submitted)](https://github.com/tsussi/cfmip-diagnostics-code-repository).
 ## How to build a repository in GitHub
    1. Sign up for GitHub (Create an account) [[https://github.com/]]
    2. Create a repository
@@ -23,7 +24,23 @@
    3. Create a wiki page: You can create a Wiki page by clicking 'Wiki' button in the middle of the buttons at the top (See an example: https://github.com/tsussi/cloud-regime-error-metric/wiki)
 
 ### How to draw a table in GitHub
-Following is an example:
-![](https://github.com/tsussi/cfmip-diagnostics-code-repository/images/How_to_draw_a_table.png)
 
-[CFMIP diagnostics code catalogue (Tsushima et al.,to be submitted)](https://github.com/tsussi/cfmip-diagnostics-code-repository)
+Please make sure that your repository provide info of input and output of your code in README in your repository: 
+An example is at: https://github.com/tsussi/cloud-regime-error-metric/blob/master/README.md
+To draw a table, you can look at the page as an example. Please view it in ‘Raw’ mode, or see the image attached to this page.
+
+   1. 	Info about Input
+      *	model variables
+         *	Variable names (use CF standard names and variable names in CMIP, if available), CMOR labels (if available), data frequency, Unit 
+         *	Format to be read in (The assumption is netCDF format for CMIP. If it is not nc format for CMIP and any conversion is necessary, please provide instruction.)
+      *	observational variables (if your code reads in observational data) 
+         * Variable names which are necessary for your diagnostics (use CF standard names and variable names in CMIP, if possible)
+         * Web address where the data can be obtained
+         * Format to be read in
+         * If any conversion is necessary, please provide instruction 
+
+   2. 	Info about Output
+      *	Is the output data or a figure? 
+      *	What is the format?
+
+
