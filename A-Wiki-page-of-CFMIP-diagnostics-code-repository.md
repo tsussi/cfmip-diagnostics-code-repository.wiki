@@ -40,8 +40,9 @@
 
 * Creating a wiki page. Describing your diagnostic will help users to understand benefits of using your diagnostic: You can create a Wiki page by clicking 'Wiki' button in the middle of the buttons at the top (See an example: https://github.com/tsussi/cloud-regime-error-metric/wiki)
 
-#### How to draw a table in GitHub
+**How to draw a table in GitHub** 
+![](https://github.com/tsussi/cfmip-diagnostics-code-repository/blob/master/images/How_to_draw_a_table.png)
 
-To draw a table, you can look at the page as an example. Please view it in ‘Raw’ mode, or see the image attached to this page.
+You can see how the table looks like in https://github.com/tsussi/cloud-regime-error-metric. You can also look at the page in a 'Writing' view in ‘Raw’ mode.
 
 
