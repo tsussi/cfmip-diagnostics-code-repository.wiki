@@ -40,9 +40,12 @@
 
 * Creating a wiki page. Describing your diagnostic will help users to understand benefits of using your diagnostic: You can create a Wiki page by clicking 'Wiki' button in the middle of the buttons at the top (See an example: https://github.com/tsussi/cloud-regime-error-metric/wiki)
 
-**How to draw a table in GitHub** 
+**How to draw a table in Readme/Wiki** 
 ![](https://github.com/tsussi/cfmip-diagnostics-code-repository/blob/master/images/How_to_draw_a_table.png)
 
 You can see how the table looks like in https://github.com/tsussi/cloud-regime-error-metric. You can also look at the page in a 'Writing' view in ‘Raw’ mode.
 
+**How to add a figure to Readme/Wiki**
 
+1. 'Upload' an image file to your repository
+1. Type '![ ]( )' and inside the '( )' type the address of the image file. For example, the address of my image above is 'https://github.com/tsussi/cfmip-diagnostics-code-repository/blob/master/images/How_to_draw_a_table.png' 
