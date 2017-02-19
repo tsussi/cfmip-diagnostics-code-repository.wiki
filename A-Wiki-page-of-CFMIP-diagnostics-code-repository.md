@@ -1,4 +1,4 @@
-# Instructions to your diagnostics code repository in [CFMIP diagnostics code catalogue (Tsushima et al.,to be submitted)](https://github.com/tsussi/cfmip-diagnostics-code-repository).
+# Instructions to your diagnostics code repository to be in [CFMIP diagnostics code catalogue (Tsushima et al.,to be submitted)](https://github.com/tsussi/cfmip-diagnostics-code-repository).
 ## Build a repository in GitHub
    1. Sign up for GitHub (Create an account) [[https://github.com/]]
    2. Create a repository
@@ -23,8 +23,15 @@
             * %git push
 
 ## Add info to a repository
-* Please make sure that your repository provide info of input and output of your code in README in your repository. An example is at: https://github.com/tsussi/cloud-regime-error-metric/blob/master/README.md
-   1. 	Info about Input
+* Provide info to README
+
+Please provide following info in README.
+An example is at: https://github.com/tsussi/cloud-regime-error-metric/blob/master/README.md
+   1.   A short description of your diagnostic
+   2.   The reference
+   3. 	Info about input and output of your code
+
+   3-1. Input
       *	model variables
          *	Variable names (use CF standard names and variable names in CMIP, if available), CMOR labels (if available), data frequency, Unit 
          *	Format to be read in (The assumption is netCDF format for CMIP. If it is not nc format for CMIP and any conversion is necessary, please provide instruction.)
@@ -34,11 +41,13 @@
          * Format to be read in
          * If any conversion is necessary, please provide instruction 
 
-   2. 	Info about Output
-      *	Is the output data or a figure? 
+   3-2.	Output
+      *	What is the output? Is the output a data file or a figure? 
       *	What is the format?
 
-* Creating a wiki page. Describing your diagnostic will help users to understand benefits of using your diagnostic: You can create a Wiki page by clicking 'Wiki' button in the middle of the buttons at the top (See an example: https://github.com/tsussi/cloud-regime-error-metric/wiki)
+* Describing your diagnostic in a wiki page
+
+This will help users to understand your diagnostic and benefits of using it: You can create a Wiki page by clicking 'Wiki' button in the middle of the buttons at the top (See an example: https://github.com/tsussi/cloud-regime-error-metric/wiki)
 
 **How to draw a table in Readme/Wiki** 
 ![](https://github.com/tsussi/cfmip-diagnostics-code-repository/blob/master/images/How_to_draw_a_table.png)
@@ -49,3 +58,6 @@ You can see how the table looks like in https://github.com/tsussi/cloud-regime-e
 
 1. 'Upload' an image file to your repository
 1. Type '![ ]( )' and inside the '( )' type the address of the image file. For example, the address of my image above is 'https://github.com/tsussi/cfmip-diagnostics-code-repository/blob/master/images/How_to_draw_a_table.png' 
+
+## To add your diagnostic to the CFMIP diagnostics code catalogue
+Please read :  http://cfmip.metoffice.com/CFMIP_diag.html
