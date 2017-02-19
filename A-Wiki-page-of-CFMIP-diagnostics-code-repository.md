@@ -1,4 +1,4 @@
-# Instructions to your diagnostics code repository to be in [CFMIP diagnostics code catalogue (Tsushima et al.,to be submitted)](https://github.com/tsussi/cfmip-diagnostics-code-repository).
+# Instructions to the CFMIP diagnostics codes repository ([CFMIP diagnostics code catalogue, Tsushima et al.,to be submitted](https://github.com/tsussi/cfmip-diagnostics-code-repository)).
 ## Build a repository in GitHub
    1. Sign up for GitHub (Create an account) [[https://github.com/]]
    2. Create a repository
@@ -59,5 +59,5 @@ You can see how the table looks like in https://github.com/tsussi/cloud-regime-e
 1. 'Upload' an image file to your repository
 1. Type '![ ]( )' and inside the '( )' type the address of the image file. For example, the address of my image above is 'https://github.com/tsussi/cfmip-diagnostics-code-repository/blob/master/images/How_to_draw_a_table.png' 
 
-## To add your diagnostic to the CFMIP diagnostics code catalogue
+## To add your diagnostic to the CFMIP diagnostics codes catalogue
 Please read :  http://cfmip.metoffice.com/CFMIP_diag.html
