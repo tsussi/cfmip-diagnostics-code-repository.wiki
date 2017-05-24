@@ -1,4 +1,4 @@
-# Instructions to your diagnostics code repository in [CFMIP diagnostics code catalogue (Tsushima et al.,to be submitted)](https://github.com/tsussi/cfmip-diagnostics-code-repository).
+# Instructions to your diagnostics code repository in [the CFMIP diagnostics code catalogue](https://www.earthsystemcog.org/projects/cfmip/) ([Tsushima et al., 2017, GMDD](cuss.net/gmd-2017-69/))
 ## Build a repository in GitHub
    1. Sign up for GitHub (Create an account) [[https://github.com/]]
    2. Create a repository
